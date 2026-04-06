@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Combate - Patrón Decorator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Armería del Héroe</h1>
+        <p>Equipa a tu héroe antes de la batalla usando el Patrón Decorator.</p>
+        
+        <div class="equipment-section">
+            <h3>Selecciona tu Equipamiento:</h3>
+            
+            <label class="checkbox-container">
+                <input type="checkbox" id="armorCheckbox" value="armor">
+                <span class="checkmark"></span>
+                Armadura de Acero (+20 Defensa)
+            </label>
+            
+            <label class="checkbox-container">
+                <input type="checkbox" id="swordCheckbox" value="sword">
+                <span class="checkmark"></span>
+                Espada de Fuego (+15 Ataque)
+            </label>
+            
+            <label class="checkbox-container">
+                <input type="checkbox" id="buffCheckbox" value="buff">
+                <span class="checkmark"></span>
+                Aura de Fuerza (+5 Ataque, +20 Vida)
+            </label>
+        </div>
+
+        <button id="fightButton" onclick="startBattle()">¡Simular Combate!</button>
+
+        <div class="battle-log-container">
+            <h3>Registro de Batalla:</h3>
+            <pre id="battleLog">Selecciona tu equipamiento y presiona el botón para pelear...</pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
